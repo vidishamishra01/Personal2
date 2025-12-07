@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="heart-float"></div>
+        <div class="content">
+            <h1>Hey Vidya!!!
+                Smile! 🌸</h1>
+            <p class="message">💖 You're stronger than you know, and this tough moment will pass, just like it always has .💖
+                Your smile lights up the world, it is important that it stays intact!💖
+                Yes, being alone may feel cold, but here's to remind you that you're not at all alone.💖
+                Vidi is always there for you.💖
+                And even if being alone feels weakening, hold on- you deserve your own company more than anyone else's. 💖</p>
+            <div class="buttons">
+                <button onclick="sendHug()">Send Hug 🤗</button>
+                <button onclick="playCheer()">Play Cheer Song 🎵</button>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="hugBar">
+                    <span id="hugCount">0</span> hugs received
+                </div>
+            </div>
+            <div class="floating-emojis" id="emojiContainer"></div>
+        </div>
+    </div>
+    <audio id="cheerSound" preload="auto">
+        <source src="Saansein Full Audio Song   Karwaan  Irrfan Khan, Dulquer Salmaan, Mithila Palkar  Prateek Kuhad - T-Series.mp3" type="audio/mpeg">
+    </audio>
+    <script src="script.js"></script>
+</body>
+</html>
